@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Recipe Cards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-decoration">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <div class="container">
+        <header class="page-header fade-in">
+            <h1 class="page-title">Delicious Recipe Collection</h1>
+            <p class="page-subtitle">Discover amazing flavors and create culinary masterpieces</p>
+        </header>
+
+        <div class="recipe-grid">
+            <article class="recipe-card fade-in">
+                <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Creamy Mushroom Risotto" class="recipe-image">
+                
+                <div class="recipe-content">
+                    <header class="recipe-header">
+                        <h2 class="recipe-title">Creamy Mushroom Risotto</h2>
+                        <p class="recipe-description">A luxurious Italian classic featuring arborio rice slowly cooked with wild mushrooms, white wine, and finished with parmesan cheese and fresh herbs.</p>
+                    </header>
+
+                    <div class="recipe-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Prep: 15 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Cook: 30 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-stopwatch"></i>
+                            <span>Total: 45 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>Serves: 4</span>
+                        </div>
+                    </div>
+
+                    <div class="recipe-body">
+                        <section class="ingredients-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-list"></i>
+                                Ingredients
+                            </h3>
+                            <ul class="ingredients-list">
+                                <li>2 cups Arborio rice</li>
+                                <li>6 cups warm vegetable stock</li>
+                                <li>1 lb mixed wild mushrooms, sliced</li>
+                                <li>1 large onion, finely chopped</li>
+                                <li>3 cloves garlic, minced</li>
+                                <li>1/2 cup dry white wine</li>
+                                <li>1 cup grated Parmesan cheese</li>
+                                <li>4 tbsp butter</li>
+                                <li>2 tbsp olive oil</li>
+                                <li>Fresh thyme and parsley</li>
+                                <li>Salt and pepper to taste</li>
+                            </ul>
+                        </section>
+
+                        <section class="instructions-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-utensils"></i>
+                                Instructions
+                            </h3>
+                            <ol class="instructions-list">
+                                <li>Heat olive oil in a large pan and sauté mushrooms until golden. Set aside.</li>
+                                <li>In the same pan, melt 2 tbsp butter and cook onion until translucent.</li>
+                                <li>Add garlic and rice, stirring for 2 minutes until rice is coated.</li>
+                                <li>Pour in wine and stir until absorbed completely.</li>
+                                <li>Add warm stock one ladle at a time, stirring constantly until absorbed.</li>
+                                <li>Continue for 18-20 minutes until rice is creamy but still has bite.</li>
+                                <li>Stir in mushrooms, remaining butter, and Parmesan cheese.</li>
+                                <li>Season with salt, pepper, and fresh herbs. Serve immediately.</li>
+                            </ol>
+                        </section>
+
+                        <section class="nutrition-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-chart-pie"></i>
+                                Nutrition Facts (Per Serving)
+                            </h3>
+                            <div class="nutrition-grid">
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">420</div>
+                                    <div class="nutrition-label">Calories</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">18g</div>
+                                    <div class="nutrition-label">Protein</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">65g</div>
+                                    <div class="nutrition-label">Carbs</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">12g</div>
+                                    <div class="nutrition-label">Fat</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">4g</div>
+                                    <div class="nutrition-label">Fiber</div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <button class="print-btn" onclick="window.print()">
+                        <i class="fas fa-print"></i>
+                        Print Recipe
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card fade-in">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Classic Margherita Pizza" class="recipe-image">
+                
+                <div class="recipe-content">
+                    <header class="recipe-header">
+                        <h2 class="recipe-title">Classic Margherita Pizza</h2>
+                        <p class="recipe-description">Authentic Italian pizza with a crispy thin crust, fresh tomato sauce, creamy mozzarella, and aromatic basil leaves. Simple yet perfect.</p>
+                    </header>
+
+                    <div class="recipe-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Prep: 20 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Cook: 12 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-stopwatch"></i>
+                            <span>Total: 32 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>Serves: 2-3</span>
+                        </div>
+                    </div>
+
+                    <div class="recipe-body">
+                        <section class="ingredients-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-list"></i>
+                                Ingredients
+                            </h3>
+                            <ul class="ingredients-list">
+                                <li>1 lb pizza dough (store-bought or homemade)</li>
+                                <li>1/2 cup pizza sauce</li>
+                                <li>8 oz fresh mozzarella, sliced</li>
+                                <li>1/4 cup grated Parmesan cheese</li>
+                                <li>Fresh basil leaves</li>
+                                <li>2 tbsp olive oil</li>
+                                <li>1 clove garlic, minced</li>
+                                <li>Salt and pepper to taste</li>
+                                <li>Flour for dusting</li>
+                            </ul>
+                        </section>
+
+                        <section class="instructions-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-utensils"></i>
+                                Instructions
+                            </h3>
+                            <ol class="instructions-list">
+                                <li>Preheat oven to 475°F (245°C). If using pizza stone, heat it in oven.</li>
+                                <li>Roll out pizza dough on floured surface to 12-inch circle.</li>
+                                <li>Transfer dough to pizza pan or parchment paper.</li>
+                                <li>Brush dough with olive oil mixed with minced garlic.</li>
+                                <li>Spread pizza sauce evenly, leaving 1-inch border for crust.</li>
+                                <li>Arrange mozzarella slices and sprinkle Parmesan cheese.</li>
+                                <li>Bake for 10-12 minutes until crust is golden and cheese bubbles.</li>
+                                <li>Remove from oven, top with fresh basil, and serve immediately.</li>
+                            </ol>
+                        </section>
+
+                        <section class="nutrition-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-chart-pie"></i>
+                                Nutrition Facts (Per Serving)
+                            </h3>
+                            <div class="nutrition-grid">
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">380</div>
+                                    <div class="nutrition-label">Calories</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">16g</div>
+                                    <div class="nutrition-label">Protein</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">45g</div>
+                                    <div class="nutrition-label">Carbs</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">14g</div>
+                                    <div class="nutrition-label">Fat</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">2g</div>
+                                    <div class="nutrition-label">Fiber</div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <button class="print-btn" onclick="window.print()">
+                        <i class="fas fa-print"></i>
+                        Print Recipe
+                    </button>
+                </div>
+            </article>
+
+            <article class="recipe-card fade-in">
+                <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Chocolate Lava Cake" class="recipe-image">
+                
+                <div class="recipe-content">
+                    <header class="recipe-header">
+                        <h2 class="recipe-title">Chocolate Lava Cake</h2>
+                        <p class="recipe-description">Decadent individual chocolate cakes with a molten center that flows like lava when cut. Perfect for special occasions and chocolate lovers.</p>
+                    </header>
+
+                    <div class="recipe-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Prep: 15 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Cook: 12 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-stopwatch"></i>
+                            <span>Total: 27 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>Serves: 4</span>
+                        </div>
+                    </div>
+
+                    <div class="recipe-body">
+                        <section class="ingredients-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-list"></i>
+                                Ingredients
+                            </h3>
+                            <ul class="ingredients-list">
+                                <li>4 oz dark chocolate (70%), chopped</li>
+                                <li>4 tbsp unsalted butter</li>
+                                <li>2 large eggs</li>
+                                <li>2 large egg yolks</li>
+                                <li>1/4 cup granulated sugar</li>
+                                <li>2 tbsp all-purpose flour</li>
+                                <li>Pinch of salt</li>
+                                <li>Butter for ramekins</li>
+                                <li>Cocoa powder for dusting</li>
+                                <li>Vanilla ice cream (optional)</li>
+                                <li>Fresh berries (optional)</li>
+                            </ul>
+                        </section>
+
+                        <section class="instructions-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-utensils"></i>
+                                Instructions
+                            </h3>
+                            <ol class="instructions-list">
+                                <li>Preheat oven to 425°F (220°C). Butter four 6-oz ramekins and dust with cocoa.</li>
+                                <li>Melt chocolate and butter in double boiler until smooth. Let cool slightly.</li>
+                                <li>Whisk eggs, egg yolks, and sugar until thick and pale.</li>
+                                <li>Fold melted chocolate mixture into egg mixture.</li>
+                                <li>Gently fold in flour and salt until just combined.</li>
+                                <li>Divide batter among prepared ramekins.</li>
+                                <li>Bake for 12-14 minutes until edges are firm but centers jiggle.</li>
+                                <li>Let cool for 1 minute, then invert onto plates. Serve immediately with ice cream.</li>
+                            </ol>
+                        </section>
+
+                        <section class="nutrition-section">
+                            <h3 class="section-title">
+                                <i class="fas fa-chart-pie"></i>
+                                Nutrition Facts (Per Serving)
+                            </h3>
+                            <div class="nutrition-grid">
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">320</div>
+                                    <div class="nutrition-label">Calories</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">8g</div>
+                                    <div class="nutrition-label">Protein</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">28g</div>
+                                    <div class="nutrition-label">Carbs</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">22g</div>
+                                    <div class="nutrition-label">Fat</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-value">3g</div>
+                                    <div class="nutrition-label">Fiber</div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <button class="print-btn" onclick="window.print()">
+                        <i class="fas fa-print"></i>
+                        Print Recipe
+                    </button>
+                </div>
+            </article>
+        </div>
+
+        <!-- Featured Recipe Section -->
+        <section class="featured-recipe-section fade-in">
+            <div class="featured-header">
+                <h2 class="featured-title">Chef's Special</h2>
+                <p class="featured-subtitle">Today's Featured Recipe</p>
+            </div>
+            
+            <article class="featured-recipe-card">
+                <div class="featured-image-container">
+                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Grilled Salmon with Vegetables" class="featured-image">
+                    <div class="featured-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Featured</span>
+                    </div>
+                </div>
+                
+                <div class="featured-content">
+                    <h3 class="featured-recipe-title">Grilled Salmon with Roasted Vegetables</h3>
+                    <p class="featured-description">Fresh Atlantic salmon perfectly grilled and served with a medley of colorful roasted vegetables. A healthy and delicious meal packed with omega-3 fatty acids and nutrients.</p>
+                    
+                    <div class="featured-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>25 min</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>4 servings</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Healthy</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Keto-friendly</span>
+                        </div>
+                    </div>
+                    
+                    <button class="view-recipe-btn">
+                        <i class="fas fa-arrow-right"></i>
+                        View Full Recipe
+                    </button>
+                </div>
+            </article>
+        </section>
+    </div>
+
+    <script>
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationDelay = '0.2s';
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.recipe-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Print functionality
+        function printRecipe(element) {
+            const printContent = element.closest('.recipe-card').outerHTML;
+            const originalContent = document.body.innerHTML;
+            
+            document.body.innerHTML = printContent;
+            window.print();
+            document.body.innerHTML = originalContent;
+            location.reload();
+        }
+    </script>
+</body>
+</html>
